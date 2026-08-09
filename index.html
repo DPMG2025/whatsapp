@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falar com a Defensoria de Divinópolis</title>
+<meta name="description" content="Contatos por área da Defensoria Pública de Minas Gerais, unidade Divinópolis. Família passa pela triagem. Execução penal, criminal e saúde falam direto com o defensor.">
+<style>
+  :root{
+    --verde:#123526;
+    --verde-claro:#1d4c37;
+    --ouro:#c08b2c;
+    --creme:#f5f3ec;
+    --papel:#fffefb;
+    --tinta:#1c211e;
+    --tinta-fraca:#5b635e;
+    --linha:#e2ded1;
+    --zap:#1f8f4e;
+    --vermelho:#b3392f;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--creme);color:var(--tinta);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px;line-height:1.55;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px 56px}
+  header{background:var(--verde);color:#fff;padding:26px 0 22px;border-bottom:5px solid var(--ouro)}
+  header .wrap{padding-bottom:0}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a8c4b4;margin:0 0 8px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:32px;line-height:1.15;margin:0 0 8px;font-weight:700}
+  header p{margin:0;color:#d5e3da;font-size:16px}
+
+  .urgente-linha{
+    background:#fbeceb;border-left:5px solid var(--vermelho);border-radius:0 8px 8px 0;
+    padding:12px 16px;margin:18px 0 0;font-size:16px;
+  }
+  .aviso{
+    background:#fdf3dd;border-left:5px solid var(--ouro);
+    padding:16px 18px;margin:18px 0;border-radius:0 8px 8px 0;
+  }
+  .aviso strong{display:block;margin-bottom:4px}
+  .aviso.urgente{background:#fbeceb;border-left-color:var(--vermelho)}
+
+  h2{
+    font-family:Georgia,"Times New Roman",serif;font-size:23px;margin:34px 0 6px;
+    padding-bottom:8px;border-bottom:2px solid var(--linha);
+  }
+  h2.primeiro{margin-top:22px}
+  .sub{color:var(--tinta-fraca);font-size:15px;margin:0 0 16px}
+
+  .busca{
+    width:100%;padding:14px 16px;font-size:17px;border:2px solid var(--linha);
+    border-radius:10px;background:var(--papel);color:var(--tinta);margin:6px 0 4px;
+  }
+  .busca:focus{outline:none;border-color:var(--verde-claro)}
+  .contagem{font-size:14px;color:var(--tinta-fraca);margin:0 0 8px;min-height:20px}
+
+  .area{
+    background:var(--papel);border:1px solid var(--linha);border-radius:12px;
+    padding:18px;margin:0 0 14px;
+  }
+  .area.destaque{border:2px solid var(--verde);}
+  .area h3{font-size:20px;margin:0 0 2px;font-family:Georgia,"Times New Roman",serif}
+  .area .quem{color:var(--tinta-fraca);font-size:15px;margin:0 0 12px}
+  .tag{
+    display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+    background:var(--verde);color:#fff;border-radius:20px;padding:3px 11px;margin:0 0 8px;font-weight:700;
+  }
+  .tag.direto{background:var(--zap)}
+  .frases{margin:0 0 14px;padding:0;list-style:none}
+  .frases li{font-size:15px;color:var(--tinta);padding:3px 0 3px 20px;position:relative}
+  .frases li::before{content:"";position:absolute;left:4px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--ouro)}
+
+  .caminho{
+    border:1px solid var(--linha);border-radius:10px;padding:15px;margin:14px 0 0;background:#faf9f4;
+  }
+  .caminho h4{
+    margin:0 0 6px;font-size:17px;font-family:Georgia,"Times New Roman",serif;
+  }
+  .caminho p{margin:0 0 10px;font-size:15px;color:var(--tinta)}
+  .caminho.novo{border-left:5px solid var(--ouro)}
+  .caminho.existente{border-left:5px solid var(--zap)}
+
+  .zap, .tel, .doc{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    color:#fff;text-decoration:none;font-weight:700;
+    padding:15px 18px;border-radius:10px;margin:8px 0 0;font-size:17px;
+  }
+  .zap{background:var(--zap)}
+  .zap:active{background:#186f3e}
+  .tel{background:var(--verde)}
+  .doc{background:var(--ouro);color:#2a1c00}
+  .zap .nome, .tel .nome, .doc .nome{display:block;font-size:14px;font-weight:600;opacity:.9}
+  .num{white-space:nowrap;font-variant-numeric:tabular-nums}
+
+  .nota{font-size:14px;color:var(--tinta-fraca);margin:12px 0 0}
+  .alerta{
+    font-size:15px;color:#7d2820;background:#fbeceb;border-radius:8px;padding:11px 14px;margin:12px 0 0;
+  }
+  .oculto{display:none}
+  .vazio{padding:18px;text-align:center;color:var(--tinta-fraca)}
+
+  footer{background:var(--verde);color:#c9dbd0;margin-top:40px;padding:24px 0}
+  footer .wrap{padding-bottom:0;font-size:15px}
+  footer strong{color:#fff}
+  footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Defensoria Pública de Minas Gerais · Divinópolis</p>
+    <h1>Falar com a Defensoria</h1>
+    <p>Encontre a sua situação e veja o caminho certo para o seu caso.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <p class="urgente-linha"><strong>Risco de vida agora:</strong> ligue 190 ou 192.</p>
+
+  <h2 class="primeiro">Qual é o seu caso?</h2>
+  <p class="sub">Digite uma palavra da sua situação, por exemplo pensão, divórcio, guarda, preso, remédio.</p>
+  <input class="busca" id="busca" type="search" placeholder="Digite aqui a sua situação" autocomplete="off" aria-label="Buscar a sua situação">
+  <p class="contagem" id="contagem"></p>
+
+  <div id="lista">
+
+    <section class="area destaque" data-chaves="familia pensão alimentos alimentícia divórcio divorcio separação guarda visita visitas paternidade dna filho filha avós avos interdição interdicao curatela curador adoção adocao alvará alvara fgts pis pasep inventário inventario partilha herança heranca casamento união estável uniao estavel grávida gravida triagem documentos">
+      <span class="tag">Passa pela triagem</span>
+      <h3>Família</h3>
+      <p class="quem">Pensão, divórcio, guarda, visitas, paternidade, interdição e alvará de pequenos valores.</p>
+      <ul class="frases">
+        <li>Quero pensão para meu filho, ou a pensão está atrasada</li>
+        <li>Pago pensão e quero reduzir, ou quero parar de pagar</li>
+        <li>Quero me divorciar, com acordo ou sem acordo</li>
+        <li>Quero a guarda, ou não estou conseguindo ver meu filho</li>
+        <li>Quero reconhecer paternidade, ou descobri que o filho não é meu</li>
+        <li>Familiar doente precisa de curador, é a interdição</li>
+        <li>Parente faleceu e deixou FGTS, PIS ou saldo em banco</li>
+      </ul>
+
+      <div class="caminho novo">
+        <h4>Caso novo, você ainda não tem processo</h4>
+        <p>Este é o caminho da maioria das pessoas. O seu caso precisa passar antes pela <strong>triagem</strong>, que confere a documentação e encaminha ao Defensor. <strong>Não chame o WhatsApp dos Defensores nesta situação</strong>, eles atendem apenas quem já tem processo em andamento.</p>
+        <p><strong>Primeiro, junte os documentos.</strong> Cada tipo de ação tem a sua lista própria, e sem a documentação completa o atendimento não pode ser agendado. A lista de cada caso está no site de documentos da unidade.</p>
+        <a class="doc" href="https://dpmg2025.github.io/documentos/">
+          <span><span class="nome">Listas de documentos por tipo de ação</span>Ver o que levar</span><span class="num">→</span>
+        </a>
+        <p style="margin:14px 0 0"><strong>Depois, procure a triagem.</strong></p>
+        <a class="tel" href="tel:+553732138698">
+          <span><span class="nome">Triagem de Família, apenas ligação</span>Ligar agora</span><span class="num">(37) 3213-8698</span>
+        </a>
+        <p class="nota">Ou vá pessoalmente: segunda a sexta, das 8h30 às 11h e das 13h às 15h30, na Av. JK, 1199, Bom Pastor.</p>
+      </div>
+
+      <div class="caminho existente">
+        <h4>Você já tem processo com a Defensoria</h4>
+        <p>Só neste caso fale direto com o seu Defensor pelo WhatsApp. O nome dele está na sua intimação e nos papéis do processo.</p>
+        <a class="zap" href="https://wa.me/5531983143497?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20J%C3%A1%20tenho%20processo%20de%20Fam%C3%ADlia.%20">
+          <span><span class="nome">Dr. Paulo</span>Falar no WhatsApp</span><span class="num">(31) 98314-3497</span>
+        </a>
+        <a class="zap" href="https://wa.me/5531984837956?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20J%C3%A1%20tenho%20processo%20de%20Fam%C3%ADlia.%20">
+          <span><span class="nome">Dr. Guilherme</span>Falar no WhatsApp</span><span class="num">(31) 98483-7956</span>
+        </a>
+        <a class="zap" href="https://wa.me/5531983450676?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20J%C3%A1%20tenho%20processo%20de%20Fam%C3%ADlia.%20">
+          <span><span class="nome">Dra. Juliana</span>Falar no WhatsApp</span><span class="num">(31) 98345-0676</span>
+        </a>
+        <a class="zap" href="https://wa.me/5531983020590?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20J%C3%A1%20tenho%20processo%20de%20Fam%C3%ADlia.%20">
+          <span><span class="nome">Dr. Leonardo</span>Falar no WhatsApp</span><span class="num">(31) 98302-0590</span>
+        </a>
+      </div>
+
+      <p class="alerta">O telefone (37) 3213-8698 é da triagem de Família e atende apenas ligação, não é WhatsApp. Nas outras áreas desta página não existe triagem: a pessoa fala direto com o Defensor.</p>
+      <p class="nota">Inventário e partilha não são atendidos nesta unidade. Em sucessões, a unidade faz apenas alvará judicial de pequenos valores.</p>
+    </section>
+
+    <section class="area" data-chaves="execução execucao penal pena condenado progressão progressao regime semiaberto aberto fechado livramento condicional remição remicao trabalho estudo saída saida temporária temporaria tornozeleira atestado transferência transferencia presídio presidio cadeia cumpre preso">
+      <span class="tag direto">Fale direto com o Defensor</span>
+      <h3>Execução penal</h3>
+      <p class="quem">Para quem já foi condenado e está cumprindo pena, no presídio ou em casa.</p>
+      <ul class="frases">
+        <li>Cumpre pena, no presídio ou em casa</li>
+        <li>Quer progressão de regime, do fechado para o semiaberto, ou para o aberto</li>
+        <li>Busca livramento condicional, remição por trabalho ou estudo</li>
+        <li>Precisa de saída temporária, tornozeleira ou atestado de pena</li>
+        <li>Pede transferência de presídio</li>
+      </ul>
+      <p class="quem">Não precisa passar pela triagem. Chame o Defensor da área pelo WhatsApp.</p>
+      <a class="zap" href="https://wa.me/5531983086103?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20Minha%20situa%C3%A7%C3%A3o%20de%20execu%C3%A7%C3%A3o%20penal%20%C3%A9%3A%20">
+        <span><span class="nome">Dr. Wanderson</span>Falar no WhatsApp</span><span class="num">(31) 98308-6103</span>
+      </a>
+      <p class="nota">Dizer apenas "está preso" não define a área. Quem foi preso ontem e quem cumpre pena há três anos estão os dois presos. Havendo audiência marcada e processo em andamento, o caso é Processo criminal, logo abaixo.</p>
+    </section>
+
+    <section class="area" data-chaves="criminal processo audiência audiencia intimação intimacao citação citacao flagrante custódia custodia inquérito inquerito denúncia denuncia queixa preso ontem julgamento vara ré réu reu acusado advogado defesa">
+      <span class="tag direto">Fale direto com o Defensor</span>
+      <h3>Processo criminal</h3>
+      <p class="quem">Para quem responde a processo que ainda está correndo.</p>
+      <ul class="frases">
+        <li>Você ou um familiar recebeu intimação ou citação da Justiça criminal</li>
+        <li>Tem audiência criminal marcada</li>
+        <li>Foi preso em flagrante, ou tem audiência de custódia</li>
+        <li>Existe inquérito, denúncia ou queixa, e ainda não houve julgamento</li>
+      </ul>
+      <p class="quem">Não precisa passar pela triagem. A sua vara está escrita na intimação: chame o Defensor daquela vara e mande a foto da intimação.</p>
+      <a class="zap" href="https://wa.me/5531984009790?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20Tenho%20processo%20na%201%C2%AA%20Vara%20Criminal.%20">
+        <span><span class="nome">1ª Vara Criminal, Dra. Rita</span>Falar no WhatsApp</span><span class="num">(31) 98400-9790</span>
+      </a>
+      <a class="zap" href="https://wa.me/5531984004104?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20Tenho%20processo%20na%202%C2%AA%20Vara%20Criminal.%20">
+        <span><span class="nome">2ª Vara Criminal, Dr. Vanderlei</span>Falar no WhatsApp</span><span class="num">(31) 98400-4104</span>
+      </a>
+      <a class="zap" href="https://wa.me/5531983091250?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20Tenho%20processo%20na%203%C2%AA%20Vara%20Criminal.%20">
+        <span><span class="nome">3ª Vara Criminal, Dra. Magali</span>Falar no WhatsApp</span><span class="num">(31) 98309-1250</span>
+      </a>
+      <p class="nota">Atendimento presencial de segunda a sexta, das 12h30 às 16h30, na Av. JK, 1199, Bom Pastor.</p>
+    </section>
+
+    <section class="area" data-chaves="saúde saude remédio remedio medicamento exame cirurgia internação internacao leito uti sus plano convênio convenio tratamento fila negado hospital">
+      <span class="tag direto">Fale direto com o Defensor</span>
+      <h3>Saúde</h3>
+      <p class="quem">Remédio, exame, cirurgia, internação ou leito negados pelo SUS ou pelo plano.</p>
+      <ul class="frases">
+        <li>O SUS negou ou está demorando com remédio, exame ou cirurgia</li>
+        <li>O plano de saúde negou cobertura</li>
+        <li>Precisa de internação, leito ou UTI</li>
+      </ul>
+      <p class="quem">Não precisa passar pela triagem. Chame o Defensor da área pelo WhatsApp.</p>
+      <a class="zap" href="https://wa.me/5531984047492?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20Minha%20situa%C3%A7%C3%A3o%20de%20sa%C3%BAde%20%C3%A9%3A%20">
+        <span><span class="nome">Dr. Pablo</span>Falar no WhatsApp</span><span class="num">(31) 98404-7492</span>
+      </a>
+      <p class="nota">Havendo risco de vida, as duas coisas valem juntas: chame o Defensor e compareça à unidade no mesmo dia. Uma não substitui a outra.</p>
+    </section>
+
+    <section class="area" data-chaves="infância infancia juventude criança crianca adolescente menor ato infracional conselho tutelar acolhimento abrigo escola creche vaga risco">
+      <span class="tag direto">Fale direto com o Defensor</span>
+      <h3>Infância e Juventude</h3>
+      <p class="quem">Criança ou adolescente em situação de risco, e ato infracional.</p>
+      <ul class="frases">
+        <li>Criança ou adolescente em risco</li>
+        <li>Adolescente respondendo a ato infracional</li>
+        <li>Acolhimento, abrigo, medidas de proteção</li>
+      </ul>
+      <p class="quem">Não precisa passar pela triagem. Chame a Defensora da área pelo WhatsApp.</p>
+      <a class="zap" href="https://wa.me/5531982311614?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Defensoria%20de%20Divin%C3%B3polis.%20Minha%20situa%C3%A7%C3%A3o%20de%20inf%C3%A2ncia%20e%20juventude%20%C3%A9%3A%20">
+        <span><span class="nome">Dra. Hellen</span>Falar no WhatsApp</span><span class="num">(31) 98231-1614</span>
+      </a>
+      <p class="nota">Havendo risco imediato, acione também o Conselho Tutelar.</p>
+    </section>
+
+  </div>
+
+  <p class="vazio oculto" id="vazio">Não encontramos essa palavra. Ligue para a unidade, (37) 3221-0330, que a Defensoria indica a área certa.</p>
+
+  <h2>É urgente?</h2>
+  <p class="sub">O que fazer agora, em cada situação.</p>
+
+  <div class="aviso urgente">
+    <strong>Violência doméstica com perigo agora</strong>
+    Ligue 190. Boletim de ocorrência e medida protetiva na delegacia, a qualquer hora. O 180 orienta.
+  </div>
+
+  <div class="aviso">
+    <strong>Recebeu intimação com prazo de 3, 5 ou 15 dias</strong>
+    Compareça hoje ou amanhã cedo à unidade, com a intimação em mãos, sem esperar juntar documentos. Av. JK, 1199, Bom Pastor.
+  </div>
+
+  <div class="aviso">
+    <strong>Familiar preso agora, flagrante ou custódia</strong>
+    Chame o Defensor da vara criminal, na lista acima, ligue (37) 3221-0330 e compareça à unidade. Em toda urgência, o contato do Defensor e o comparecimento valem juntos, um não substitui o outro.
+  </div>
+
+  <h2>Telefones da unidade</h2>
+  <p class="sub">Os dois números atendem apenas ligação. Nenhum deles é WhatsApp.</p>
+
+  <a class="tel" href="tel:+553732210330">
+    <span><span class="nome">Telefone geral da unidade</span>Ligar agora</span><span class="num">(37) 3221-0330</span>
+  </a>
+  <a class="tel" href="tel:+553732138698">
+    <span><span class="nome">Triagem de Família</span>Ligar agora</span><span class="num">(37) 3213-8698</span>
+  </a>
+
+  <div class="aviso">
+    <strong>Atendimento presencial</strong>
+    Triagem de Família: segunda a sexta, das 8h30 às 11h e das 13h às 15h30.
+    Criminal e execução penal: segunda a sexta, das 12h30 às 16h30.
+    Av. JK, 1199, Bom Pastor, Divinópolis.
+  </div>
+
+  <p class="nota">O atendimento é gratuito para quem comprovar insuficiência de recursos. Leve documento de identidade, comprovante de endereço e comprovante de renda de todos os moradores da casa maiores de 18 anos, tudo em cópia legível.</p>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <strong>Defensoria Pública de Minas Gerais, unidade Divinópolis</strong><br>
+    Av. JK, 1199, Bom Pastor, Divinópolis, MG<br>
+    (37) 3221-0330 · (37) 3213-8698<br>
+    Documentos e perguntas frequentes: <a href="https://dpmg2025.github.io/documentos/">dpmg2025.github.io/documentos</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var busca = document.getElementById('busca');
+  var areas = Array.prototype.slice.call(document.querySelectorAll('.area'));
+  var vazio = document.getElementById('vazio');
+  var contagem = document.getElementById('contagem');
+
+  function limpa(s){
+    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  }
+
+  areas.forEach(function(a){
+    a.dataset.busca = limpa(a.dataset.chaves + ' ' + a.textContent);
+  });
+
+  busca.addEventListener('input', function(){
+    var termo = limpa(busca.value.trim());
+    if(!termo){
+      areas.forEach(function(a){ a.classList.remove('oculto'); });
+      vazio.classList.add('oculto');
+      contagem.textContent = '';
+      return;
+    }
+    var achou = 0;
+    areas.forEach(function(a){
+      var bate = a.dataset.busca.indexOf(termo) !== -1;
+      a.classList.toggle('oculto', !bate);
+      if(bate){ achou++; }
+    });
+    vazio.classList.toggle('oculto', achou !== 0);
+    contagem.textContent = achou === 1 ? '1 área encontrada' : achou + ' áreas encontradas';
+  });
+})();
+</script>
+
+</body>
+</html>
