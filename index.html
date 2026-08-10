@@ -84,16 +84,17 @@
   .caminho.existente{border-left:5px solid var(--zap)}
 
   .zap, .tel, .doc{
-    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
     color:#fff;text-decoration:none;font-weight:700;
-    padding:15px 18px;border-radius:10px;margin:8px 0 0;font-size:17px;
+    padding:14px 16px;border-radius:10px;margin:8px 0 0;font-size:17px;
   }
+  .zap>span:first-child, .tel>span:first-child, .doc>span:first-child{flex:1 1 150px;min-width:0}
   .zap{background:var(--zap)}
   .zap:active{background:#186f3e}
   .tel{background:var(--verde)}
   .doc{background:var(--ouro);color:#2a1c00}
   .zap .nome, .tel .nome, .doc .nome{display:block;font-size:14px;font-weight:600;opacity:.9}
-  .num{white-space:nowrap;font-variant-numeric:tabular-nums}
+  .num{white-space:nowrap;font-variant-numeric:tabular-nums;flex:0 0 auto;margin-left:auto}
 
   .nota{font-size:14px;color:var(--tinta-fraca);margin:12px 0 0}
   .alerta{
@@ -147,7 +148,7 @@
         <h4>Caso novo, você ainda não tem processo</h4>
         <p>Este é o caminho da maioria das pessoas. O seu caso precisa passar antes pela <strong>triagem</strong>, que confere a documentação e encaminha ao Defensor. <strong>Não chame o WhatsApp dos Defensores nesta situação</strong>, eles atendem apenas quem já tem processo em andamento.</p>
         <p><strong>Primeiro, junte os documentos.</strong> Cada tipo de ação tem a sua lista própria, e sem a documentação completa o atendimento não pode ser agendado. A lista de cada caso está no site de documentos da unidade.</p>
-        <a class="doc" href="https://dpmg2025.github.io/documentos/">
+        <a class="doc" href="https://dpmg2025.github.io/documentos/#modelos">
           <span><span class="nome">Listas de documentos por tipo de ação</span>Ver o que levar</span><span class="num">→</span>
         </a>
         <p style="margin:14px 0 0"><strong>Depois, procure a triagem.</strong></p>
@@ -253,7 +254,7 @@
 
   </div>
 
-  <p class="vazio oculto" id="vazio">Não encontramos essa palavra. Ligue para a unidade, (37) 3221-0330, que a Defensoria indica a área certa.</p>
+  <p class="vazio oculto" id="vazio">Não encontramos essa palavra. Ligue para a unidade, <a href="tel:+553732210330" style="color:#123526;font-weight:700">(37) 3221-0330</a>, que a Defensoria indica a área certa.</p>
 
   <h2>É urgente?</h2>
   <p class="sub">O que fazer agora, em cada situação.</p>
@@ -270,7 +271,7 @@
 
   <div class="aviso">
     <strong>Familiar preso agora, flagrante ou custódia</strong>
-    Chame o Defensor da vara criminal, na lista acima, ligue (37) 3221-0330 e compareça à unidade. Em toda urgência, o contato do Defensor e o comparecimento valem juntos, um não substitui o outro.
+    Chame o Defensor da vara criminal, na lista acima, ligue <a href="tel:+553732210330" style="color:#123526;font-weight:700">(37) 3221-0330</a> e compareça à unidade. Em toda urgência, o contato do Defensor e o comparecimento valem juntos, um não substitui o outro.
   </div>
 
   <h2>Telefones da unidade</h2>
@@ -299,7 +300,7 @@
     <strong>Defensoria Pública de Minas Gerais, unidade Divinópolis</strong><br>
     Av. JK, 1199, Bom Pastor, Divinópolis, MG<br>
     (37) 3221-0330 · (37) 3213-8698<br>
-    Documentos e perguntas frequentes: <a href="https://dpmg2025.github.io/documentos/">dpmg2025.github.io/documentos</a>
+    Documentos e perguntas frequentes: <a href="https://dpmg2025.github.io/documentos/#modelos">dpmg2025.github.io/documentos</a>
   </div>
 </footer>
 
@@ -315,7 +316,10 @@
   }
 
   areas.forEach(function(a){
-    a.dataset.busca = limpa(a.dataset.chaves + ' ' + a.textContent);
+    var t = a.querySelector('h3') ? a.querySelector('h3').textContent : '';
+    var q = a.querySelector('.quem') ? a.querySelector('.quem').textContent : '';
+    var f = a.querySelector('.frases') ? a.querySelector('.frases').textContent : '';
+    a.dataset.busca = limpa(a.dataset.chaves + ' ' + t + ' ' + q + ' ' + f);
   });
 
   busca.addEventListener('input', function(){
